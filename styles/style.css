@@ -156,3 +156,71 @@
 .play-icon{
     margin-right: 5px;
 }
+
+/* Notes section styles */
+
+.notes-container {
+    text-align: center;
+    font-size: 38px;
+    font-weight: bold;
+    color: #001931;
+    padding: 60px 120px;
+    background: #6273821A;
+}
+
+.notes-desc{
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 20px;
+    color: #627382;
+}
+
+.icon-cnt{
+    background-color: #F95555;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+/* .note-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+} */
+
+.note-card-heading{
+    font-size: 24px;
+    font-weight: semi-bold;
+    color: #001931;
+    margin-top: 20px;
+}
+
+.note-card-desc{
+    font-size: 16px;
+    font-weight: 400;
+    color: #627382;
+    margin-top: 10px;
+}
+
+.note-card{
+    margin-top: 40px;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.cards-wrapper{
+    display: flex;
+    gap: 24px;
+}

@@ -73,7 +73,7 @@
     color: white;
 }
 
-.early-access {
+.early-access-block {
     text-align: center;
     background-color: white;
     padding: 7px 4px;
@@ -280,4 +280,64 @@
     list-style: none;
     font-weight: 500;
     color: #001931;
+}
+
+/* Early Access Section Styles */
+.early-access-container{
+    background-color: #6273821A;
+    margin: 40px 120px;
+    padding: 80px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border-radius: 12px;
+}
+
+.ea-heading {
+    font-size: 40px;
+    font-weight: 700;
+    color: #001931;
+    text-align: center;
+}
+
+.ea-desc {
+    font-size: 16px;
+    font-weight: 400;
+    color: #627382;
+    text-align: center;
+    margin-top: 16px;
+    line-height: 1.5;
+}
+
+.ea-btn {
+    background-color: #469165;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    padding: 12px 16px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition-duration: 0.5s;
+    border-radius: 4px;
+    margin-top: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ea-btn:hover {
+    background-color: transparent;
+    color: #001931;
+    border: 1px solid #001931;
+}
+.lheading{
+    font-size: 14px;
+    font-weight: 400;
+    color: #627382;
+}
+
+.uni-list{
+    list-style: none;;
 }

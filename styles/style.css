@@ -204,6 +204,8 @@
     font-weight: 400;
     color: #627382;
     margin-top: 10px;
+    /* letter-spacing: px; */
+    width: 265px;
 }
 
 .note-card{
@@ -223,4 +225,59 @@
 .cards-wrapper{
     display: flex;
     gap: 24px;
+}
+
+/* Image with text section styles */
+
+.img-with-text-container{
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 120px;
+    align-items: center;
+    gap: 60px;
+}
+.img-wrapper{
+    border-radius: 12px;
+}
+
+.iwt-subheading{
+    font-size: 16px;
+    font-weight: 500;
+    color: #30B868;
+
+}
+
+.iwt-heading{
+    font-size: 48px;
+    font-weight: 700;
+    color: #001931;
+    margin-top: 10px;
+}
+
+.iwt-desc{
+    font-size: 16px;
+    font-weight: 400;
+    color: #627382;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+.list-items-wrapper{
+    margin-top: 30px;
+    
+
+}
+
+.list-item{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    gap: 6px;
+}
+
+.list-item li{
+    list-style: none;
+    font-weight: 500;
+    color: #001931;
 }
